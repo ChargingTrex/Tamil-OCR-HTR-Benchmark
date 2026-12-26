@@ -190,6 +190,7 @@ leaderboard/           static site: index.html (ranking), scripts.html (scores b
 docs/METHODOLOGY.md    methodology, prompts and scoring rubric in full
 docs/real-data.md      real data in v1, wanted sources, how to contribute a dataset
 docs/RELATED-WORK.md   review of benchmark, OCR/HTR and Tamil OCR research, and what it changed here
+docs/PALM-LEAF-BENCHMARK-GAPS.md  other public manuscript benchmarks, and what the palm-leaf track still needs
 docs/DATASHEET.md      datasheet and BetterBench self-assessment
 docs/MCP.md            the MCP server: setup for Claude Code / Desktop, tools, workflows, rules
 .mcp.json              registers the MCP server with Claude Code for this repository
